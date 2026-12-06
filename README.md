@@ -5,5 +5,5 @@ with compulsory multi-jumps, negamax alpha-beta with iterative deepening
 to a fixed 15,000-node budget, transposition table, killer + history
 ordering, capture quiescence, and a material + piece-square + trade
 evaluation. Deterministic: no clock, no randomness, so replays reproduce
-every move. `main.py` is a zlib-compressed payload with a tiny unpacker;
-the readable source it unpacks is the engine described above.
+every move. `main.py` is the plain readable source of the engine above,
+written to fit the 4,096-byte cap.
